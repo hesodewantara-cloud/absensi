@@ -1,0 +1,2 @@
+Please add the 'success.json' Lottie file in this directory.
+The application is already configured to use it.

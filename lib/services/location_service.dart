@@ -25,12 +25,18 @@ class LocationService {
       throw Exception('Izin lokasi ditolak secara permanen.');
     }
 
-    return await Geolocator.getCurrentPosition(
+    final position = await Geolocator.getCurrentPosition(
       locationSettings: const LocationSettings(
         accuracy: LocationAccuracy.high,
         distanceFilter: 0,
       ),
     );
+
+    if (position.isMocked) {
+      throw Exception('Fake GPS terdeteksi. Matikan aplikasi lokasi palsu.');
+    }
+
+    return position;
   }
 
   double _calculateDistance(double lat1, double lon1, double lat2, double lon2) {

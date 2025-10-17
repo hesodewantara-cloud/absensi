@@ -15,6 +15,7 @@ dependencies:
   cupertino_icons: ^1.0.8
   salomon_bottom_bar: ^3.3.2
   font_awesome_flutter: ^10.7.0
+  google_fonts: ^6.2.1
   lottie: ^3.1.2
   provider: ^6.1.2
   webview_flutter: ^4.8.0
@@ -26,6 +27,7 @@ dependencies:
 
   # Maps & Geolocation
   flutter_map: ^8.2.2
+  flutter_map_marker_popup: ^6.1.2
   latlong2: ^0.9.1
   geolocator: ^14.0.2
 
@@ -44,5 +46,5 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
- # assets:
-    #- assets/
+  assets:
+    - assets/lottie/
